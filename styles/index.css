@@ -149,3 +149,6 @@ h1 .ic{color:#b34a1a;font-size:.9em;vertical-align:-0.08em}
 
 .flag{display:inline-block!important}
 .s .ic{display:inline-block}
+
+.vr{flex:none!important;height:610px;margin-top:22px!important}
+.vr .rr{padding:14px 0!important}
