@@ -1,0 +1,23 @@
+{
+  "name": "rust-anything-claude-istanbul",
+  "version": "0.0.0",
+  "private": true,
+  "author": "Erkam Yaman (https://github.com/erkamyaman)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "scripts": {
+    "dev": "slide-ng dev",
+    "build": "slide-ng build",
+    "export": "slide-ng export",
+    "format": "slide-ng format",
+    "test": "node tests/smoke.mjs"
+  },
+  "dependencies": {
+    "@ng-icons/core": "^36.1.0",
+    "@ng-icons/lucide": "^36.1.0",
+    "@slide-ng/core": "^3.7.1"
+  }
+}
