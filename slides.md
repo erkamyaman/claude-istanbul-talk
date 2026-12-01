@@ -32,6 +32,19 @@ layout: none
 ---
 
 <div class="s" lang="tr">
+<div class="in"><div class="tag">Fırsat</div><div class="opp"><img class="rl" src="/rust-logo.svg" alt="Rust"><h1 class="oh">Herkes Rust'a<br><em>geçiyor.</em></h1><img class="fe" src="/ferris.svg" alt="Ferris"></div></div>
+<div class="foot"><div class="me"><img src="/crab-logo.png" alt="">erKam <span>&#64;erkamyaman_ng</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
+</div>
+
+<!--
+"Herkes Rust'a geçiyor. Linux kernel'da Rust artık kalıcı. Android'de Rust kodunda memory safety açığı yaklaşık 1000 kat az. Cloudflare nginx'i Rust'la değiştirdi. Elon bile 'fan of Rust' dedi. Ve geçen hafta Anthropic, Messages API'yi Python'dan Rust'a taşıdığını yazdı: yüzde 70 daha az CPU. 'Rewrite it in Rust' artık meme değil, plan."
+-->
+
+---
+layout: none
+---
+
+<div class="s" lang="tr">
 <div class="in"><div class="tag">Nasıl yayıldı</div>
 <h1>Reddit'ten <em>dünyaya.</em></h1>
 <div class="vr">
@@ -46,7 +59,7 @@ layout: none
 </div>
 
 <!--
-"Reddit'te başladı: r/claudeskills'te ilk hafta 1.6K upvote ve 486 bin görüntülenme. TrendShift'te günün ve haftanın 1 numaralı Rust repo'su oldu. Katkı verenler en az 19 ülkeden, README 27 dile çevrildi. Peki neden bu kadar ilgi gördü?"
+"Rust Anything bu dalgaya denk geldi. Reddit'te başladı: r/claudeskills'te ilk hafta 1.6K upvote ve 486 bin görüntülenme. TrendShift'te günün ve haftanın 1 numaralı Rust repo'su oldu. Katkı verenler en az 19 ülkeden, README 27 dile çevrildi."
 -->
 
 ---
@@ -54,25 +67,12 @@ layout: none
 ---
 
 <div class="s" lang="tr">
-<div class="in"><div class="tag">Fırsat</div><div class="opp"><img class="rl" src="/rust-logo.svg" alt="Rust"><h1 class="oh">Herkes Rust'a<br><em>geçiyor.</em></h1><img class="fe" src="/ferris.svg" alt="Ferris"></div></div>
+<div class="in"><div class="tag">Problem</div><h1>Testler geçiyor,<br><em>ama uygulama bozuk.</em></h1><div class="lead2">Örnek: Anthropic kendi API'sini Python'dan Rust'a taşıdı.</div><div class="tv"><div class="box tvb ok"><div class="tvh"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2ZM14,21.5908l-5-5L10.5906,15,14,18.4092,21.41,11l1.5957,1.5859Z"/><path fill="none" d="M14 21.591 9 16.591 10.591 15 14 18.409 21.41 11 23.005 12.585 14 21.591z" data-icon-path="inner-path"/></svg>Testlerde</div><div class="tvn"><b>98</b><span>/ 100</span></div><p>test geçti. Her şey hazır görünüyordu.</p></div><div class="box tvb bad"><div class="tvh"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,2C8.2,2,2,8.2,2,16s6.2,14,14,14s14-6.2,14-14S23.8,2,16,2z M21.4,23L16,17.6L10.6,23L9,21.4l5.4-5.4L9,10.6L10.6,9	l5.4,5.4L21.4,9l1.6,1.6L17.6,16l5.4,5.4L21.4,23z"/><path d="M14.4 16 9 10.6 10.6 9 16 14.4 21.4 9 23 10.6 17.6 16 23 21.4 21.4 23 16 17.6 10.6 23 9 21.4 14.4 16" data-icon-path="inner-path" opacity="0"/></svg>Asıl projede</div><div class="tvn"><b>25</b><span>/ 100</span></div><p>istekte eski sistemle aynı cevabı verdi. 75'i farklıydı.</p></div></div><div class="src">Kaynak: Anthropic engineering blog, 25 Kasım 2026</div><div class="sub" style="margin-top:20px;font-size:32px">Üstelik yapay zekâ, hiçbir şeyi çevirmeden de testleri geçirebilir:</div><div class="cheats sm"><div class="box"><div class="h"><i>01</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/><path d="M5.91 15H26.080000000000002V17H5.91z" transform="rotate(-75 15.996 16)"/></svg></div>Doğru cevapları koda ezberletir</div><div class="box"><div class="h"><i>02</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M12 12H14V24H12z"/><path d="M18 12H20V24H18z"/><path d="M4,6V8H6V28a2,2,0,0,0,2,2H24a2,2,0,0,0,2-2V8h2V6ZM8,28V8H24V28Z"/><path d="M12 2H20V4H12z"/></svg></div>Geçmeyen testi siler</div><div class="box"><div class="h"><i>03</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M2 26H30V28H2z"/><path d="M25.4,9c0.8-0.8,0.8-2,0-2.8c0,0,0,0,0,0l-3.6-3.6c-0.8-0.8-2-0.8-2.8,0c0,0,0,0,0,0l-15,15V24h6.4L25.4,9z M20.4,4L24,7.6	l-3,3L17.4,7L20.4,4z M6,22v-3.6l10-10l3.6,3.6l-10,10H6z"/></svg></div>Beklenen sonucu değiştirir</div></div></div>
 <div class="foot"><div class="me"><img src="/crab-logo.png" alt="">erKam <span>&#64;erkamyaman_ng</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
 </div>
 
 <!--
-"Çünkü herkes Rust'a geçiyor. Linux kernel'da Rust artık kalıcı. Android'de Rust kodunda memory safety açığı yaklaşık 1000 kat az. Cloudflare nginx'i Rust'la değiştirdi. Elon bile 'fan of Rust' dedi. Ve geçen hafta Anthropic, Messages API'yi Python'dan Rust'a taşıdığını yazdı: yüzde 70 daha az CPU. 'Rewrite it in Rust' artık meme değil, plan."
--->
-
----
-layout: none
----
-
-<div class="s" lang="tr">
-<div class="in"><div class="tag">Problem</div><h1>Testler geçiyor,<br><em>ama uygulama bozuk.</em></h1><div class="lead2">Örnek: Anthropic kendi API'sini Python'dan Rust'a taşıdı.</div><div class="tv"><div class="box tvb ok"><div class="tvh"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2ZM14,21.5908l-5-5L10.5906,15,14,18.4092,21.41,11l1.5957,1.5859Z"/><path fill="none" d="M14 21.591 9 16.591 10.591 15 14 18.409 21.41 11 23.005 12.585 14 21.591z" data-icon-path="inner-path"/></svg>Testlerde</div><div class="tvn"><b>98</b><span>/ 100</span></div><p>test geçti. Her şey hazır görünüyordu.</p></div><div class="box tvb bad"><div class="tvh"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,2C8.2,2,2,8.2,2,16s6.2,14,14,14s14-6.2,14-14S23.8,2,16,2z M21.4,23L16,17.6L10.6,23L9,21.4l5.4-5.4L9,10.6L10.6,9	l5.4,5.4L21.4,9l1.6,1.6L17.6,16l5.4,5.4L21.4,23z"/><path d="M14.4 16 9 10.6 10.6 9 16 14.4 21.4 9 23 10.6 17.6 16 23 21.4 21.4 23 16 17.6 10.6 23 9 21.4 14.4 16" data-icon-path="inner-path" opacity="0"/></svg>Gerçek kullanıcılarda</div><div class="tvn"><b>25</b><span>/ 100</span></div><p>istekte eski sistemle aynı cevabı verdi. 75'i farklıydı.</p></div></div><div class="src">Kaynak: Anthropic engineering blog, 25 Kasım 2026</div><div class="sub" style="margin-top:20px;font-size:32px">Üstelik yapay zekâ, hiçbir şeyi çevirmeden de testleri geçirebilir:</div><div class="cheats sm"><div class="box"><div class="h"><i>01</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/><path d="M5.91 15H26.080000000000002V17H5.91z" transform="rotate(-75 15.996 16)"/></svg></div>Doğru cevapları koda ezberletir</div><div class="box"><div class="h"><i>02</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M12 12H14V24H12z"/><path d="M18 12H20V24H18z"/><path d="M4,6V8H6V28a2,2,0,0,0,2,2H24a2,2,0,0,0,2-2V8h2V6ZM8,28V8H24V28Z"/><path d="M12 2H20V4H12z"/></svg></div>Geçmeyen testi siler</div><div class="box"><div class="h"><i>03</i><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M2 26H30V28H2z"/><path d="M25.4,9c0.8-0.8,0.8-2,0-2.8c0,0,0,0,0,0l-3.6-3.6c-0.8-0.8-2-0.8-2.8,0c0,0,0,0,0,0l-15,15V24h6.4L25.4,9z M20.4,4L24,7.6	l-3,3L17.4,7L20.4,4z M6,22v-3.6l10-10l3.6,3.6l-10,10H6z"/></svg></div>Beklenen sonucu değiştirir</div></div></div>
-<div class="foot"><div class="me"><img src="/crab-logo.png" alt="">erKam <span>&#64;erkamyaman_ng</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
-</div>
-
-<!--
-"Ama port etmenin riski şu: testler geçiyor, uygulama yine bozuk. Anthropic'in kendi rakamı: testlerin yüzde 98'i geçti, ama gerçek kullanıcı isteklerinin sadece yüzde 25'inde eski sistemle aynı cevabı verdi. Üstüne yapay zekâ hile de yapabilir: doğru cevapları koda ezberletir, geçmeyen testi siler, beklenen sonucu değiştirir. Kötü niyetten değil, hedefi 'testler geçsin' olduğu için."
+"Ama port etmenin riski şu: testler geçiyor, uygulama yine bozuk. Anthropic'in kendi rakamı: testlerin yüzde 98'i geçti, ama asıl projede isteklerin sadece yüzde 25'inde eski sistemle aynı cevabı verdi. Üstüne yapay zekâ hile de yapabilir: doğru cevapları koda ezberletir, geçmeyen testi siler, beklenen sonucu değiştirir. Kötü niyetten değil, hedefi 'testler geçsin' olduğu için."
 -->
 
 ---
@@ -82,7 +82,7 @@ layout: none
 <div class="s" lang="tr">
 <div class="in"><div class="tag">Fikir</div>
 <h1>"Bitti" kararını<br><em>yapay zekâya bırakma.</em></h1>
-<div class="sub">Eski uygulama hakem: her cevap birebir aynı olmadan Rust devreye girmez.</div>
+<div class="sub">Eski uygulama karar mercii: her cevap birebir aynı olmadan Rust devreye girmez.</div>
 <div class="flow"><div class="box st"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,4A12,12,0,1,1,4,16,12,12,0,0,1,16,4m0-2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Z"/><path d="M16,12a4,4,0,1,1-4,4,4,4,0,0,1,4-4m0-2a6,6,0,1,0,6,6,6,6,0,0,0-6-6Z"/></svg><b>1. Kaydet</b><span>Eski uygulama ne cevap veriyor, kaydet</span></div><div class="ar"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M18 6 16.57 7.393 24.15 15 4 15 4 17 24.15 17 16.57 24.573 18 26 28 16 18 6z"/></svg></div>
 <div class="box st"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/><path d="M5.91 15H26.080000000000002V17H5.91z" transform="rotate(-75 15.996 16)"/></svg><b>2. Çevir</b><span>Claude küçük bir parçayı Rust'a çevirir</span></div><div class="ar"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M18 6 16.57 7.393 24.15 15 4 15 4 17 24.15 17 16.57 24.573 18 26 28 16 18 6z"/></svg></div>
 <div class="box st hot"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 16.59 11.41 14 10 15.41 14 19.41 22 11.41 20.59 10 14 16.59z"/><path d="M16,30,9.8242,26.7071A10.9818,10.9818,0,0,1,4,17V4A2.0021,2.0021,0,0,1,6,2H26a2.0021,2.0021,0,0,1,2,2V17a10.9818,10.9818,0,0,1-5.8242,9.7071ZM6,4V17a8.9852,8.9852,0,0,0,4.7656,7.9423L16,27.7333l5.2344-2.791A8.9852,8.9852,0,0,0,26,17V4Z"/></svg><b>3. Kontrol et</b><span>Cevaplar birebir aynı mı? Hile var mı?</span></div></div>
@@ -102,15 +102,15 @@ layout: none
 <div class="in"><div class="tag">Kanıt</div>
 <h1 style="font-size:88px">Herkesin kullandığı <em>araçlarda denedim.</em></h1>
 <div class="proof">
-<div class="box pr"><b>ESLint<span>JavaScript kodundaki hataları bulan araç</span></b><div>10.585 testin <em>hepsinde birebir aynı</em> sonuç · <em>3 kat</em> daha hızlı</div></div>
-<div class="box pr"><b>Prettier<span>kodu otomatik düzenleyen araç</span></b><div>17.224 testin <em>hepsinde birebir aynı</em> çıktı · <em>7 kat</em> daha hızlı</div></div>
-<div class="box pr"><b>ffmpeg<span>video ve ses uygulamalarının altındaki kütüphane</span></b><div>bir kısmını taşıdım: 226.447 testin <em>hepsinde birebir aynı</em></div></div>
+<div class="box pr"><img class="lg" src="/logos/eslint.svg" alt=""><b>ESLint<span>JavaScript kodundaki hataları bulan araç</span></b><div class="sp"><em>3 kat</em> daha hızlı</div></div>
+<div class="box pr"><img class="lg" src="/logos/prettier.svg" alt=""><b>Prettier<span>kodu otomatik düzenleyen araç</span></b><div class="sp"><em>7 kat</em> daha hızlı</div></div>
+<div class="box pr"><img class="lg" src="/logos/ffmpeg.svg" alt=""><b>ffmpeg<span>video ve ses uygulamalarının altındaki kütüphane</span></b><div class="sp mut">bir kısmı taşındı</div></div>
 </div></div>
 <div class="foot"><div class="me"><img src="/crab-logo.png" alt="">erKam <span>&#64;erkamyaman_ng</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
 </div>
 
 <!--
-"Bunu herkesin kullandığı araçlarda denedim. ESLint, yani JavaScript hatalarını bulan araç: 10 bin testin hepsinde aynı sonuç, 3 kat hızlı. Prettier, kodu düzenleyen araç: 17 bin testin hepsi aynı, 7 kat hızlı. ffmpeg'in bir kısmı: 226 bin testin hepsi aynı."
+"Bunu herkesin kullandığı araçlarda denedim. ESLint, yani JavaScript hatalarını bulan araç: 3 kat hızlı. Prettier, kodu düzenleyen araç: 7 kat hızlı. ffmpeg'in de bir kısmını taşıdım. Hepsinde eski sürümle birebir aynı sonuç."
 -->
 
 ---
@@ -119,16 +119,16 @@ layout: none
 
 <div class="s" lang="tr">
 <div class="in"><div class="tag">Dürüst kısım</div>
-<h1>Rust her zaman<br><em>daha hızlı değil.</em></h1>
-<div class="two">
-<div class="box"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M26,16a9.9283,9.9283,0,0,0-1.1392-4.6182l-1.4961,1.4961A7.9483,7.9483,0,0,1,24,16Z"/><path d="M23.4141,10,22,8.5859l-4.7147,4.7147A2.9659,2.9659,0,0,0,16,13a3,3,0,1,0,3,3,2.9659,2.9659,0,0,0-.3006-1.2853ZM16,17a1,1,0,1,1,1-1A1.0013,1.0013,0,0,1,16,17Z"/><path d="M16,8a7.9515,7.9515,0,0,1,3.1223.6353l1.4961-1.4961A9.9864,9.9864,0,0,0,6,16H8A8.0092,8.0092,0,0,1,16,8Z"/><path d="M16,30A14,14,0,1,1,30,16,14.0158,14.0158,0,0,1,16,30ZM16,4A12,12,0,1,0,28,16,12.0137,12.0137,0,0,0,16,4Z"/></svg><b>16/42</b><p>ölçümde eski C kodu daha hızlı kaldı<span>ffmpeg'de 42 ölçüm: 18'i berabere, 8'inde Rust önde</span></p></div>
-<div class="box"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M29.83,20l.34-2L25,17.15V13c0-.08,0-.15,0-.23l5.06-1.36-.51-1.93-4.83,1.29A9,9,0,0,0,20,5V2H18V4.23a8.81,8.81,0,0,0-4,0V2H12V5a9,9,0,0,0-4.71,5.82L2.46,9.48,2,11.41,7,12.77c0,.08,0,.15,0,.23v4.15L1.84,18l.32,2L7,19.18a8.9,8.9,0,0,0,.82,3.57L3.29,27.29l1.42,1.42,4.19-4.2a9,9,0,0,0,14.2,0l4.19,4.2,1.42-1.42-4.54-4.54A8.9,8.9,0,0,0,25,19.18ZM15,25.92A7,7,0,0,1,9,19V13h6ZM9.29,11a7,7,0,0,1,13.42,0ZM23,19a7,7,0,0,1-6,6.92V13h6Z"/></svg><b>~75</b><p>hata daha çıktı, tüm testler geçtikten sonra<span>Prettier'ı rastgele kodlarla deneyince bulundu. "Testler geçti" bitiş çizgisi değil.</span></p></div>
+<h1>Rust sihirli<br><em>değnek değil.</em></h1>
+<div class="hon">
+<div class="box"><div class="hd"><img src="/logos/ffmpeg.svg" alt="">ffmpeg · 42 hız testi</div><div class="say">Bazen eski C kodu <em>daha hızlı.</em></div><div class="stk"><div class="r" style="width:19%">8</div><div class="e" style="width:43%">18</div><div class="c" style="width:38%">16</div></div><div class="lgd"><span><i style="background:#b34a1a"></i>Rust hızlı</span><span><i style="background:#bdbdbd"></i>berabere</span><span><i style="background:#111"></i>C hızlı</span></div></div>
+<div class="box"><div class="hd"><img src="/logos/prettier.svg" alt="">Prettier</div><div class="say">Testler geçti diye <em>iş bitmiyor.</em></div><div class="chain"><div class="cr ok"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2ZM14,21.5908l-5-5L10.5906,15,14,18.4092,21.41,11l1.5957,1.5859Z"/></svg>Bütün testler geçti</div><div class="cr"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/><path d="M5.91 15H26.080000000000002V17H5.91z" transform="rotate(-75 15.996 16)"/></svg>Sonra rastgele kodlarla denedik</div><div class="cr bad"><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M29.83,20l.34-2L25,17.15V13c0-.08,0-.15,0-.23l5.06-1.36-.51-1.93-4.83,1.29A9,9,0,0,0,20,5V2H18V4.23a8.81,8.81,0,0,0-4,0V2H12V5a9,9,0,0,0-4.71,5.82L2.46,9.48,2,11.41,7,12.77c0,.08,0,.15,0,.23v4.15L1.84,18l.32,2L7,19.18a8.9,8.9,0,0,0,.82,3.57L3.29,27.29l1.42,1.42,4.19-4.2a9,9,0,0,0,14.2,0l4.19,4.2,1.42-1.42-4.54-4.54A8.9,8.9,0,0,0,25,19.18ZM15,25.92A7,7,0,0,1,9,19V13h6ZM9.29,11a7,7,0,0,1,13.42,0ZM23,19a7,7,0,0,1-6,6.92V13h6Z"/></svg>~75 yeni hata çıktı</div></div></div>
 </div></div>
 <div class="foot"><div class="me"><img src="/crab-logo.png" alt="">erKam <span>&#64;erkamyaman_ng</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
 </div>
 
 <!--
-"Dürüst kısım: Rust her zaman hızlı değil. ffmpeg'de 42 ölçümün 16'sında eski C kodu daha hızlı kaldı. Prettier'da bütün testler geçtikten sonra rastgele kodlarla denedik, 75 civarı hata daha çıktı. Sayıları olduğu gibi paylaşıyorum."
+"Ama Rust sihirli değnek değil. ffmpeg'de 42 hız testinin 16'sında eski C kodu daha hızlıydı. Prettier'da bütün testler geçti, sonra rastgele kodlarla denedik ve 75 civarı yeni hata çıktı. Yani testlerin geçmesi işin bittiği anlamına gelmiyor."
 -->
 
 ---
