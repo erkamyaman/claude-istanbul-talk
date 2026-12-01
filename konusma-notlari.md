@@ -1,6 +1,6 @@
 # Claude Istanbul, 5 dakika (hedef 4:50, 9 slayt)
 
-**1/9 (0:00–0:20)** "15 gün önce GitHub'da bir repo açtım. Bugün 12K star'ı, 69 contributor'ı ve 559 merged PR'ı var."
+**1/9 (0:00–0:20)** "15 gün önce GitHub'da bir repo açtım. Bugün 12.5K star'ı, 69 contributor'ı ve 559 merged PR'ı var."
 
 **2/9 (0:20–0:45)** "Kısaca ben: Türkiye'den bir software engineer'ım, günlerim Angular'ın içinde geçiyor. Angular'a 265 merged PR'ım var, çoğu docs tarafında. Angular katkılarım sayesinde son 4 aydır Claude'un open source programındayım. Bu sunum da kendi yaptığım slide.ng ile hazırlandı. Son zamanlarda agent'larla open source projeler yapıyorum, Rust Anything de bunlardan biri."
 
