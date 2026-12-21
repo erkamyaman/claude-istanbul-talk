@@ -238,3 +238,79 @@ h1 .ic{color:#b34a1a;font-size:.9em;vertical-align:-0.08em}
 .tri .lgo{width:56px;height:56px;object-fit:contain}
 .tri .t.les{border-color:#b34a1a;border-width:3px;background:#fff6f0}
 .tri .t.les b,.tri .t.les .n{color:#b34a1a}
+.lp{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.lps{padding:26px 30px}
+.lps code{display:block;font-size:40px;font-weight:500;color:#111}
+.lps span{display:block;margin-top:10px;font-size:27px;color:#555;font-weight:500;line-height:1.25}
+.lps.hot{border-color:#b34a1a;border-width:5px}
+.lps.hot code{color:#b34a1a}
+.cmd.lpc{margin-top:34px;margin-bottom:auto;font-size:38px;align-self:flex-start}
+.ct{margin-top:auto;margin-bottom:auto;padding:18px 40px}
+.ctr{display:grid;grid-template-columns:100px 1.05fr .75fr 1.3fr 1.4fr;align-items:center;gap:18px;padding:11px 0;border-top:1.5px solid #e4e4e4;font-size:30px}
+.ctr:first-child{border-top:0}
+.ctr.hd{font-family:Plex;font-size:22px;color:#777;text-transform:uppercase;padding:8px 0}
+.ctr .lang{font-family:Plex;font-size:22px;color:#777}
+.ctr code{font-size:32px;background:none;padding:0}
+.ctr b{font-family:Plex;font-weight:500;font-size:32px}
+.ctr b.rs{color:#b34a1a;word-break:break-all;font-size:27px}
+.kg .box{padding:34px 40px}
+.kg .box.hot{border-color:#b34a1a;border-width:5px}
+.kg h3{margin:0 0 14px;font-size:44px;font-weight:800;letter-spacing:-0.02em}
+.kg ul{list-style:none;margin:0;padding:0}
+.kg li{display:flex;gap:12px;align-items:flex-start;font-size:29px;font-weight:550;line-height:1.3;padding:8px 0}
+.kg li .ic{flex:none;font-size:34px;color:#b34a1a;margin:0}
+.kg code{font-size:26px;background:#f1f1f1;padding:0 8px;border-radius:6px}
+.sub.kgs{margin-top:20px;margin-bottom:auto;font-size:30px}
+.sub.kgs code{font-size:28px}
+svg.lg{width:120px;height:120px;color:#111}
+.me2 .oss{margin-left:auto;display:flex;flex-direction:column;gap:14px}
+.me2 .oss .cl{margin-left:0;padding:16px 26px}
+.me2 .cl.cx{border-color:#111}
+.me2 .cxi{width:64px;height:64px;flex:none}
+.pj .col:first-child .it{padding:7px 0}
+.pj .col:first-child .it b{font-size:26px}
+.pj .col:first-child .it span{font-size:19px;margin-top:1px}
+.pj .col:first-child .it .pl{width:44px;height:44px}
+.it i.pro{border:2px solid #b34a1a;border-radius:8px;padding:0 8px;font-size:18px}
+.me2{gap:26px}
+.me2 > img{width:104px;height:104px}
+.me2 h1{font-size:82px!important}
+.me2 .sub2{font-size:24px}
+.me2 .oss{gap:10px}
+.me2 .oss .cl{padding:10px 22px;gap:16px}
+.me2 .oss .cl img,.me2 .cxi{width:46px;height:46px}
+.me2 .oss .cl b{font-size:25px}
+.me2 .oss .cl span{font-size:19px}
+.pj{gap:22px}
+.pj .col{padding:18px 28px}
+.pj .col:first-child .it{padding:5px 0}
+.pj .col .it,.pj .col:first-child .it{padding:12px 0;align-items:center}
+.pj .col .it b,.pj .col:first-child .it b{font-size:30px}
+.pj .col .it .pl,.pj .col:first-child .it .pl{grid-row:auto;width:46px;height:46px}
+.me2 > img{width:130px;height:130px}
+.me2 h1{font-size:96px!important}
+.me2 .sub2{font-size:27px}
+.pj .col .it,.pj .col:first-child .it{padding:17px 0}
+.pj .col .it b,.pj .col:first-child .it b{font-size:38px}
+.pj .col .it i{font-size:27px}
+.pj .col .it i .ic{font-size:25px}
+.pj .col .it i.pro{font-size:23px}
+.pj .col .it .pl,.pj .col:first-child .it .pl{width:56px;height:56px}
+.it{grid-template-columns:78px 1fr auto!important}
+.pj .col h3{font-size:24px;margin-bottom:8px}
+.pj .col .it,.pj .col:first-child .it{padding:11px 0}
+.pj .col .it b,.pj .col:first-child .it b{font-size:34px}
+.pj .col .it .pl,.pj .col:first-child .it .pl{width:50px;height:50px}
+.me2 > img{width:116px;height:116px}
+.me2 h1{font-size:88px!important}
+.tag.trc{display:flex;align-items:center;gap:18px}
+.tag.trc img{width:84px;height:84px;border-radius:50%}
+.tag.trc{gap:24px;font-size:30px}
+.tag.trc img{width:130px;height:130px}
+.ct{padding:26px 48px}
+.ctr{grid-template-columns:130px 1.2fr .8fr 1fr 1fr!important;padding:24px 0!important;font-size:40px}
+.ctr code,.ctr b{font-size:44px!important}
+.ctr .lang{font-size:26px}
+.ctr.hd{font-size:24px;padding:10px 0!important}
+.ctr{grid-template-columns:120px 1.5fr 1fr 1fr 1fr!important}
+.ctr code,.ctr b{font-size:40px!important;white-space:nowrap}
