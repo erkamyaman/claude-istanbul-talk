@@ -2,7 +2,7 @@
 
 **1/12 · Açılış** "Herkese iyi akşamlar, davet için Veli'ye ve Türkiye Rust Community'ye teşekkürler. 16 Kasım'da GitHub'da bir repo açtım, bir ay oldu. 17.8K star, 143 contributor ve 1.580 merged PR var. Bu akşam size bu fikrin nereden çıktığını ve içeride nasıl çalıştığını anlatacağım."
 
-**2/12 · Ben kimim** "Kısaca ben: Türkiye'den bir software engineer'ım, günlerim Angular'ın içinde geçiyor. Angular'a 265 merged PR'ım var, çoğu docs tarafında. Angular katkılarım sayesinde Claude'un open source programındayım, Rust Anything de Codex'in open source programına kabul edildi. Bu sunum da kendi yaptığım slide.ng ile hazırlandı. Son zamanlarda agent'larla open source projeler yapıyorum, Rust Anything de bunlardan biri."
+**2/12 · Ben kimim** "Kısaca ben: Türkiye'den bir software engineer'ım, günlerim Angular'ın içinde geçiyor. Angular'a 265 merged PR'ım var, çoğu docs tarafında. Bu sunum da kendi yaptığım slide.ng ile hazırlandı. Son zamanlarda agent'larla open source projeler yapıyorum, Rust Anything de bunlardan biri."
 
 **3/12 · Nasıl yayıldı** "Önce kısaca nasıl yayıldığını göstereyim. Her şey Reddit'te başladı: r/claudeskills'te ilk hafta 1.6K upvote ve 486 bin görüntülenme. TrendShift'te günün ve haftanın 1 numaralı Rust repo'su oldu. Katkı verenler en az 19 ülkeden. X'te, YouTube'da, Threads'te, LinkedIn'de influencer'lar paylaştı, reels ve videolar çekildi."
 
