@@ -141,13 +141,13 @@ layout: none
 <div class="proof">
 <div class="box pr"><img class="lg" src="/logos/prettier.svg" alt=""><b>Prettier<span>2.360 dosyada birebir aynı çıktı</span></b><div class="sp"><em>18,8–19,8 kat</em> daha hızlı</div></div>
 <div class="box pr"><img class="lg" src="/logos/eslint.svg" alt=""><b>ESLint<span>443 gerçek dosyada, 90 kuralda aynı sonuç</span></b><div class="sp">yaklaşık <em>3 kat</em> daha hızlı</div></div>
-<div class="box pr"><svg class="lg" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/></svg><b>json-server<span>514 HTTP isteğinin hepsi aynı cevabı verdi, boştayken</span></b><div class="sp">bellek <em>74 MB</em> yerine <em>3,5 MB</em></div></div>
+<div class="box pr"><svg class="lg" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M31 16 24 23 22.59 21.59 28.17 16 22.59 10.41 24 9 31 16z"/><path d="M1 16 8 9 9.41 10.41 3.83 16 9.41 21.59 8 23 1 16z"/></svg><b>json-server<span>514 HTTP isteğinin hepsi aynı cevabı verdi, boştayken</span></b><div class="sp"><em>74 MB</em> yerine <em>3,5 MB</em> RAM</div></div>
 </div></div>
 <div class="foot"><div class="me"><img src="/crab-logo.png" alt="">Rust Anything <span class="sh"><img src="/logos/x.svg" alt="X">&#64;erkamyaman_ng</span><span class="sh"><img src="/logos/github.svg" alt="GitHub">erkamyaman</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
 </div>
 
 <!--
-"Gerçek araçlarda denedim. Prettier'da port'un kapsadığı 2.360 dosyada 18,8 ile 19,8 kat arası hızlandı, çıktı byte'ı byte'ına aynı. ESLint'te 443 gerçek dosya ve 90 kuralda aynı çıktı. komut satırında 26 kat görünüyor ama çoğu Node'un açılış süresi, dürüst rakam yaklaşık 3 kat. json-server'ı da bütün olarak taşıdım: 514 HTTP isteğinin hepsi aynı cevabı verdi, boştayken bellek 74 MB'tan 3,5 MB'a indi."
+"Gerçek araçlarda denedim. Prettier'da port'un kapsadığı 2.360 dosyada 18,8 ile 19,8 kat arası hızlandı, çıktı byte'ı byte'ına aynı. ESLint'te 443 gerçek dosya ve 90 kuralda aynı çıktı. komut satırında 26 kat görünüyor ama çoğu Node'un açılış süresi, dürüst rakam yaklaşık 3 kat. json-server'ı da bütün olarak taşıdım: 514 HTTP isteğinin hepsi aynı cevabı verdi, boştayken RAM 74 MB'tan 3,5 MB'a indi."
 -->
 
 ---
