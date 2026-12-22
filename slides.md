@@ -136,41 +136,6 @@ layout: none
 ---
 
 <div class="s" lang="tr">
-<div class="in"><div class="tag">record</div>
-<h1>Aynı kod, <em>farklı cevap.</em></h1>
-<div class="sub">İkisi de çalışır, ama cevap farklı. record bunları kendisi dener.</div>
-<div class="box ct"><div class="ctr hd"><span></span><span>Orijinal</span><span></span><span>Rust</span><span></span></div><div class="ctr"><span class="lang">JS</span><code>&quot;😀&quot;.length</code><b>2</b><code>&quot;😀&quot;.len()</code><b class="rs">4</b></div><div class="ctr"><span class="lang">JS</span><code>[10, 9, 1].sort()</code><b>[1, 10, 9]</b><code>v.sort()</code><b class="rs">[1, 9, 10]</b></div><div class="ctr"><span class="lang">Python</span><code>-7 // 2</code><b>-4</b><code>-7 / 2</code><b class="rs">-3</b></div></div>
-</div>
-<div class="foot"><div class="me"><img src="/crab-logo.png" alt="">Rust Anything <span class="sh"><img src="/logos/x.svg" alt="X">&#64;erkamyaman_ng</span><span class="sh"><img src="/logos/github.svg" alt="GitHub">erkamyaman</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
-</div>
-
-<!--
-"Rust topluluğu bunu bilir ama port ederken unutulur. JavaScript'te bir emoji'nin uzunluğu 2, Rust'ta len() 4 döner, çünkü byte sayar. JS sort sayıları yazı gibi sıralar, 10'u 9'dan önce koyar. Python'da -7 bölü 2 aşağı yuvarlanır ve -4 olur, Rust sıfıra doğru keser ve -3 olur. Hepsi derlenir, testleriniz de muhtemelen bunları denemez. record emoji, NaN, eksi sıfır, overflow sınırları gibi tuzakları her parametrede kendisi deniyor ve orijinalin cevabını kaydediyor."
--->
-
----
-layout: none
----
-
-<div class="s" lang="tr">
-<div class="in"><div class="tag" lang="en">Bridge ve gate</div>
-<h1>Uygulamanın geri kalanı <em>değişmez.</em></h1>
-<div class="two kg"><div class="box"><h3>Bridge</h3><ul><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Node için napi-rs, Python için PyO3</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Aynı fonksiyon, aynı import</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span><code>enable</code> ile açılır, <code>disable</code> ile kapanır</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span><code>shadow</code> ile iki sürüm canlıda yan yana çalışır, farklar raporlanır</span></li></ul></div>
-<div class="box hot"><h3>Gate neyi geçirmez</h3><ul><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Kayıttaki case'ler değiştirilmiş ya da silinmişse</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Orijinal kod kayıttan sonra değişmişse</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Hiç görmediği yeni input'larda farklı cevap veriyorsa</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>Orijinal hata dönerken Rust <code>panic</code> ediyorsa</span></li><li><svg class="ic" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M14 21.414 9 16.413 10.413 15 14 18.586 21.585 11 23 12.415 14 21.414z"/></svg><span>fmt, clippy ya da <code>unsafe</code> audit'ten geçmiyorsa</span></li></ul></div></div>
-<div class="sub kgs"><code>selftest</code> bilerek hatalı port ve bozuk kayıt koyar, gate'in hepsini yakaladığını gösterir.</div>
-</div>
-<div class="foot"><div class="me"><img src="/crab-logo.png" alt="">Rust Anything <span class="sh"><img src="/logos/x.svg" alt="X">&#64;erkamyaman_ng</span><span class="sh"><img src="/logos/github.svg" alt="GitHub">erkamyaman</span></div><div class="pg">{{ $page() }}/{{ $nav.total }}</div></div><div class="bar"></div>
-</div>
-
-<!--
-"Uygulamanın geri kalanı değişmiyor. Node için napi-rs, Python için PyO3 kullanıyoruz, aynı fonksiyon aynı import'la çağrılıyor. enable ile Rust'ı açıyorsunuz, disable ile byte'ı byte'ına eski hâline dönüyor. shadow ile canlıda ikisini yan yana çalıştırıp farkları görebiliyorsunuz. Önemli kısım gate: agent'ın hile yapmasını zorlaştırıyor. Kaydı değiştirirse, orijinal değiştiyse, hiç görmediği yeni girdilerde tutmuyorsa, orijinal hata dönerken Rust panic ediyorsa geçmiyor. selftest de bilerek yanlış port koyup gate'in yakaladığını kanıtlıyor."
--->
-
----
-layout: none
----
-
-<div class="s" lang="tr">
 <div class="in"><div class="tag">Kanıt</div>
 <h1 style="font-size:88px">Gerçek araçlarda, <em>ölçerek.</em></h1>
 <div class="proof">
