@@ -314,3 +314,16 @@ svg.lg{width:120px;height:120px;color:#111}
 .ctr.hd{font-size:24px;padding:10px 0!important}
 .ctr{grid-template-columns:120px 1.5fr 1fr 1fr 1fr!important}
 .ctr code,.ctr b{font-size:40px!important;white-space:nowrap}
+
+.ex{display:grid;grid-template-columns:380px minmax(0,1fr) 180px 230px;align-items:center;column-gap:24px;padding:26px 40px}
+.ex b{font-size:44px;font-weight:800;letter-spacing:-0.03em}
+.ex b span{display:block;font-size:26px;font-weight:500;color:#777;letter-spacing:0;margin-top:4px}
+.ex code{font-family:Plex;line-height:1.3;font-size:46px;background:none;padding:0;white-space:nowrap}
+.ex i{font-style:normal;font-size:76px;font-weight:800;text-align:center;line-height:1}
+.ex u{text-decoration:none;font-size:44px;font-weight:750;text-align:right;color:#555}
+.ex.no i,.ex.no u{color:#b34a1a}
+.ex.hot{background:#111}.ex.hot b,.ex.hot code,.ex.hot i,.ex.hot u{color:#fafafa}.ex.hot b span{color:#bbb}
+.ex u s{display:block;text-decoration:none;font-family:Plex;font-size:28px;font-weight:500;color:#777;margin-top:4px}.ex.hot u s{color:#bbb}
+.proof.exs{margin-bottom:0;gap:18px}.exs .ex{padding:20px 40px}
+.sub.exl{margin-top:26px;margin-bottom:auto;font-size:34px}.sub.exl code{font-family:Plex;font-size:32px;color:#b34a1a;background:none;padding:0}
+.ex code small{display:block;font-size:30px;color:#777}.ex.hot code small{color:#bbb}
